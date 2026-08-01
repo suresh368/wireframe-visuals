@@ -1,0 +1,23 @@
+{
+  "name": "wireframe-visuals",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently --names \"BACKEND,ADMIN\" --prefix-colors \"cyan,magenta\" \"npm run backend\" \"npm run admin\"",
+    "backend": "cd backend && uvicorn main:app --reload --port 8000",
+    "admin": "cd admin-dashboard && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "@tailwindcss/vite": "^4.2.1",
+    "framer-motion": "^12.36.0",
+    "lucide-react": "^0.577.0",
+    "react-router-dom": "^7.13.1",
+    "tailwindcss": "^4.2.1",
+    "three": "^0.183.2"
+  }
+}

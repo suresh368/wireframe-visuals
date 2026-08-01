@@ -1,0 +1,69 @@
+# Root-level monorepo ignore rules
+
+# Node / package managers
+**/node_modules/
+**/.npm/
+**/.pnpm-store/
+
+# React / Vite
+**/dist/
+**/.vite/
+**/coverage/
+
+# Environment files
+**/.env
+**/.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+
+# Temporary files
+.cache/
+temp/
+tmp/
+
+# Build files
+build/
+out/
+
+# Deployment platforms
+.render/
+.vercel/
+
+# Misc
+*.swp
+*.swo
+
+# Keep source and project manifests
+!package.json
+!package-lock.json
+!requirements.txt
+!README.md
+!LICENSE
+!vite.config.js
+!src/
+!public/
+!backend/
