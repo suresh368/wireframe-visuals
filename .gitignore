@@ -1,16 +1,21 @@
 # Root-level monorepo ignore rules
 
 # Node / package managers
+node_modules/
 **/node_modules/
 **/.npm/
 **/.pnpm-store/
 
 # React / Vite
+dist/
 **/dist/
 **/.vite/
+coverage/
 **/coverage/
 
 # Environment files
+.env
+.env.*
 **/.env
 **/.env.*
 !.env.example
@@ -19,6 +24,7 @@
 *.log
 npm-debug.log*
 yarn-debug.log*
+yarn-error.log*
 pnpm-debug.log*
 
 # Operating System
@@ -48,6 +54,7 @@ tmp/
 # Build files
 build/
 out/
+**/build/
 
 # Deployment platforms
 .render/
@@ -61,8 +68,6 @@ out/
 !package.json
 !package-lock.json
 !requirements.txt
-!README.md
-!LICENSE
 !vite.config.js
 !src/
 !public/
